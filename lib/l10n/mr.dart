@@ -1,0 +1,47 @@
+final Map<String, String> mr = {
+  "register_form": "साधक नोंदणी",
+  "Enter OTP": "ओटीपी टाका",
+  "first_name": "भाविकाचे नाव",
+  "last_name": "भाविकाचे आडनाव",
+  "fullName": "साधकाचे संपूर्ण नाव",
+  "full_address": "पसाधकाचा निवासी पत्ता (संपूर्ण)",
+  "village_address": "गावचा पत्ता (संपूर्ण)",
+  "city": "शहर",
+  "age": "वय",
+  "aadhar": "आधार क्रमांक",
+  "mobile": "मोबाईल नंबर",
+  "send_otp": "ओटीपी पाठवा",
+  "enter_otp": "ओटीपी टाका",
+  "verify_otp": "ओटीपी पडताळणी करा",
+  "spiritual_initiation": "साधकाने अनुग्रह घेतली आहे का?",
+  "initiation_date": "अनुग्रह दिनांक",
+  "initiation_place": "अनुग्रह स्थळ",
+  "malkari": "साधक माळकरी आहे का?",
+  "wari": "साधकाची नियमित वारी",
+  "devotee_type": "साधक प्रकार",
+  "main_devotee": "मुख्य साधक",
+  "secondary_devotee": "उप साधक",
+  "register_btn": "नोंदणी करा",
+  "otp_sent": "ओटीपी पाठवला",
+  "otp_verified": "मोबाईल पडताळणी झाली",
+  "invalid_mobile": "योग्य मोबाईल नंबर टाका",
+  "invalid_otp": "चुकीचा ओटीपी",
+  "upload_photo": "साधकाचा फोटो",
+  "register_btn": "नोंदणी करा",
+  "personal details" : "वैयक्तिक माहिती",
+  "address" : "पत्ता",
+  "mobile verification" : "मोबाईल पडताळणी",
+  "please provide your details to begin your spiritual journey." : "आपली आध्यात्मिक यात्रा सुरू करण्यासाठी कृपया आपली माहिती द्या",
+  "personal" : "वैयक्तिक",
+  "step" : "टप्पा",
+  "address details" : "पत्ता माहिती",
+// कृपया प्रथम मोबाईल नंबरची पडताळणी करा
+// कृपया वैध १० अंकी मोबाईल नंबर टाका
+// हा नंबर आधीच नोंदणीकृत आहे
+// मोबाईल पडताळणी झाली ✅
+// कृपया आपला फोटो अपलोड करा
+// नोंदणी अयशस्वी झाली ❌
+"spiritual": "आध्यात्मिक",
+  "spiritual details": "अनुग्रह माहिती",
+"photo" : "फोटो",
+};
